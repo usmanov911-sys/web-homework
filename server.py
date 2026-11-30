@@ -9,11 +9,10 @@ class SimpleHandler(BaseHTTPRequestHandler):
     # Маппинг маршрутов к файлам
     ROUTES = {
         '/': 'templates/index.html',
-        '/about': 'templates/about.html',
-        '/services': 'templates/services.html',
+        '/category': 'templates/category.html',
+        '/catalog': 'templates/catalog.html',
         '/contacts': 'templates/contacts.html',
     }
-
     def _send_html_response(self, status_code: int, file_path: str) -> None:
         """Читает HTML-файл через контекстный менеджер и отправляет клиенту."""
         try:
